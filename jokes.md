@@ -17,3 +17,11 @@
 - Why was the Git repository so tidy? Everything had its proper branch.
 - Why did the developer stay near the keyboard? They wanted to keep tabs on everything.
 - Why did the algorithm take the scenic route? It was searching for the optimal path.
+- Why did the programmer quit their job? They did not get arrays.
+- Why was the computer cold? It left its Windows open.
+- Why did the developer carry a pencil? In case they needed to draw a quick diagram.
+- Why did the API cross the road? To get to the other endpoint.
+- Why was the variable nervous? Its value kept changing.
+- Why did the developer clean their desk? They had too many unresolved dependencies.
+- Why did the binary tree avoid arguments? It preferred balanced discussions.
+- Why was the pull request so patient? It was waiting for approval.
